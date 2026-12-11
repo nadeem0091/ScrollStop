@@ -10,6 +10,32 @@ while the rest of each app keeps working.
 * Kotlin, Jetpack Compose, Material 3, single activity, MVVM (ViewModel + StateFlow),
   manual DI (`AppContainer` in `ScrollStopApp.kt`), DataStore + Room, WorkManager.
 
+![ScrollStop](docs/feature-graphic.png)
+
+## Download
+
+**[Download the latest APK (Releases)](https://github.com/nadeem0091/ScrollStop/releases/latest)**: Android 8.0 or newer.
+
+1. Download `ScrollStop-x.y.z.apk` on the phone and open it (allow "Install unknown apps" if asked).
+2. Open ScrollStop and follow the steps: turn on the Accessibility service, then tap **Allow** on the
+   "Keep ScrollStop running" banner so the phone does not put it to sleep.
+3. Optional: set a 6-digit parent PIN in Settings. Changing settings or uninstalling then needs the PIN.
+
+If Play Protect says "App blocked", turn off *Scan apps with Play Protect* in the Play Store
+for the install, then turn it back on. Sideloaded apps that use Accessibility get this warning.
+
+| Home | App settings | Settings | Stats |
+|---|---|---|---|
+| ![](docs/screenshot-1-home.png) | ![](docs/screenshot-2-detail.png) | ![](docs/screenshot-3-settings.png) | ![](docs/screenshot-4-stats.png) |
+
+### Features
+
+* Per app: **Always block**, **Daily limit**, **Reduce slowly** (e.g. 15 min allowed, 15 min break), or off.
+* Night / study schedule and a self-control cooldown before protection can be turned off.
+* Parent mode: 6-digit PIN, uninstall needs the PIN, optional hidden app icon (dial `*#*#7867#*#*` to open).
+* Silent blocking: no message, the Short just closes.
+* Stats: blocks today, streak, time saved. Everything stays on the phone.
+
 ---
 
 ## 1. Build
