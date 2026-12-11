@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- System texts -->
+    <string name="accessibility_service_description">ScrollStop یہ اجازت صرف شارٹ ویڈیو والی اسکرین پہچاننے کے لیے استعمال کرتی ہے (یوٹیوب شارٹس، انسٹاگرام ریلز، فیس بک ریلز، ٹک ٹاک، اسنیپ چیٹ اسپاٹ لائٹ، شارٹس ویب سائٹس) اور آپ کی جگہ \"واپس\" دباتی ہے۔ یہ صرف انہی ایپس کی اسکرین دیکھتی ہے۔ کچھ بھی محفوظ، جمع یا کہیں نہیں بھیجا جاتا۔ ScrollStop کے پاس انٹرنیٹ کی اجازت ہی نہیں ہے۔</string>
+    <string name="device_admin_description">PIN کے بغیر ScrollStop کو ہٹانے سے روکتی ہے۔</string>
+    <string name="device_admin_explanation">یہ آن ہو تو ScrollStop اَن انسٹال نہیں ہو گی جب تک یہ بند نہ کی جائے، اور اسے بند کرنے کے لیے آپ کا PIN چاہیے۔ فون پر کوئی اور کنٹرول استعمال نہیں ہوتا۔</string>
+    <string name="device_admin_disable_warning">اَن انسٹال تحفظ بند ہو جائے گا۔</string>
+    <string name="notif_channel_name">تحفظ کی حالت</string>
+    <string name="notif_channel_desc">جب شارٹس بلاک ہونا بند ہو جائیں تو آپ کو بتاتی ہے۔</string>
+    <string name="notif_off_title">تحفظ بند ہے</string>
+    <string name="notif_off_text">شارٹس بلاک نہیں ہو رہے۔ یہاں ٹیپ کریں اور ScrollStop دوبارہ آن کریں۔</string>
+    <string name="overlay_blocked">شارٹس بلاک 🛑 — آپ نے 1 منٹ بچایا</string>
+
+    <!-- Common buttons -->
+    <string name="btn_next">آگے</string>
+    <string name="btn_start">شروع کریں</string>
+    <string name="btn_skip">چھوڑیں</string>
+    <string name="btn_agree">متفق ہوں، آگے چلیں</string>
+    <string name="btn_not_now">ابھی نہیں</string>
+    <string name="btn_open_settings">سیٹنگز کھولیں</string>
+    <string name="btn_continue">جاری رکھیں</string>
+    <string name="btn_allow">اجازت دیں</string>
+    <string name="btn_turn_on">آن کریں</string>
+    <string name="btn_cancel">منسوخ</string>
+    <string name="btn_done">ہو گیا</string>
+    <string name="btn_save">محفوظ کریں</string>
+    <string name="btn_ok">ٹھیک ہے</string>
+    <string name="btn_unlock">کھولیں</string>
+    <string name="btn_back">واپس</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title_1">شارٹس آپ کا وقت کھا رہے ہیں</string>
+    <string name="onb_body_1">بس ایک اور ویڈیو… اور ایک گھنٹہ گیا۔ نہ ختم ہونے والی چھوٹی ویڈیوز روز وقت چُراتی ہیں۔</string>
+    <string name="onb_title_2">صرف شارٹس بلاک ہوں گے</string>
+    <string name="onb_body_2">باقی ایپ چلتی رہے گی: یوٹیوب کی عام ویڈیوز، انسٹاگرام چیٹ اور فیس بک پوسٹس۔</string>
+    <string name="onb_title_3">اپنی زبان چنیں</string>
+    <string name="onb_body_3">بعد میں سیٹنگز سے بدل سکتے ہیں۔</string>
+
+    <!-- Permission -->
+    <string name="perm_disclosure_title">ایک اجازت چاہیے</string>
+    <string name="perm_disclosure_intro">شارٹس بلاک کرنے کے لیے ScrollStop اینڈرائیڈ کی Accessibility اجازت استعمال کرتی ہے۔ براہِ کرم پڑھ لیں یہ کیا کرتی ہے:</string>
+    <string name="perm_point_1">یہ صرف یوٹیوب، انسٹاگرام، فیس بک، ٹک ٹاک، اسنیپ چیٹ اور ویب براؤزر دیکھتی ہے تاکہ شارٹس اور ریلز کی اسکرین پہچان سکے۔</string>
+    <string name="perm_point_2">جیسے ہی کوئی شارٹ کھلے، یہ آپ کی جگہ \"واپس\" دباتی ہے (ٹک ٹاک میں ہوم اسکرین پر لے جاتی ہے)۔</string>
+    <string name="perm_point_3">کچھ بھی محفوظ، جمع یا شیئر نہیں ہوتا۔ ScrollStop کے پاس انٹرنیٹ کی اجازت نہیں، اس لیے کوئی ڈیٹا فون سے باہر نہیں جا سکتا۔</string>
+    <string name="perm_point_4">آپ جب چاہیں اسے بند کر سکتے ہیں۔</string>
+    <string name="perm_guide_title">تحفظ آن کریں</string>
+    <string name="perm_step_1">نیچے \"سیٹنگز کھولیں\" پر ٹیپ کریں۔</string>
+    <string name="perm_step_2">\"ScrollStop\" تلاش کریں۔ یہ \"Installed apps\" یا \"Downloaded apps\" میں ہو سکتی ہے۔</string>
+    <string name="perm_step_3">اسے آن کریں اور \"Allow\" پر ٹیپ کریں۔</string>
+    <string name="perm_waiting">آپ کے آن کرنے کا انتظار ہے…</string>
+    <string name="perm_done">تحفظ آن ہے ✅</string>
+    <string name="perm_restricted_tip">سوئچ گرے ہے یا \"Restricted setting\" لکھا ہے؟ App info کھولیں > اوپر کونے میں ⋮ > \"Allow restricted settings\"، پھر دوبارہ کوشش کریں۔</string>
+    <string name="btn_app_info">App info کھولیں</string>
+    <string name="perm_notif_title">یاددہانی کی اجازت دیں</string>
+    <string name="perm_notif_body">تاکہ تحفظ بند ہو جائے تو ہم آپ کو بتا سکیں۔</string>
+    <string name="oem_title">فون کے مشورے، تاکہ یہ چلتی رہے</string>
+    <string name="oem_intro">کچھ فون پیچھے چلنے والی ایپس بند کر دیتے ہیں۔ اگر کچھ دیر بعد بلاکنگ رک جائے تو یہ کریں:</string>
+    <string name="oem_xiaomi">شیاؤمی / ریڈمی / پوکو: Autostart آن کریں اور Battery saver میں \"No restrictions\" چنیں۔</string>
+    <string name="oem_oppo">اوپو / ریئل می / ون پلس: Auto launch کی اجازت دیں اور بیٹری آپٹیمائزیشن بند کریں۔</string>
+    <string name="oem_vivo">ویوو / آئی کیو او: Background start اور High background power کی اجازت دیں۔</string>
+    <string name="oem_samsung">سام سنگ: Battery > Background usage limits > ScrollStop کو Sleeping apps سے نکالیں۔</string>
+    <string name="btn_autostart">آٹو اسٹارٹ</string>
+    <string name="btn_battery">بیٹری</string>
+
+    <!-- Home -->
+    <string name="home_protection_on">تحفظ آن</string>
+    <string name="home_protection_off">تحفظ بند</string>
+    <string name="home_tap_to_turn_off">بند کرنے کے لیے ٹیپ کریں</string>
+    <string name="home_tap_to_turn_on">آن کرنے کے لیے ٹیپ کریں</string>
+    <string name="banner_off_title">تحفظ بند ہے — دوبارہ آن کریں</string>
+    <string name="banner_off_body">فون نے ScrollStop بند کر دی ہے، اس لیے شارٹس بلاک نہیں ہو رہے۔</string>
+    <plurals name="home_stats_blocks">
+        <item quantity="one">آج %d بار بلاک کیا</item>
+        <item quantity="other">آج %d بار بلاک کیا</item>
+    </plurals>
+    <plurals name="home_stats_minutes">
+        <item quantity="one">تقریباً %d منٹ بچایا</item>
+        <item quantity="other">تقریباً %d منٹ بچائے</item>
+    </plurals>
+    <string name="home_more">مزید</string>
+    <string name="home_schedule_active">شیڈول کا وقت: ابھی تمام شارٹس بلاک ہیں</string>
+    <string name="countdown_title">تحفظ %1$s میں بند ہو گا</string>
+    <string name="countdown_body">ارادہ بدل گیا؟ منسوخ کریں اور محفوظ رہیں۔</string>
+    <string name="used_today">آج %2$d میں سے %1$d منٹ استعمال ہوئے</string>
+
+    <string name="app_browser">براؤزر</string>
+    <string name="app_sub_youtube">شارٹس</string>
+    <string name="app_sub_instagram">ریلز</string>
+    <string name="app_sub_facebook">ریلز</string>
+    <string name="app_sub_tiktok">پوری ایپ</string>
+    <string name="app_sub_snapchat">اسپاٹ لائٹ</string>
+    <string name="app_sub_browser">شارٹس ویب سائٹس</string>
+
+    <string name="mode_short_always">ہمیشہ</string>
+    <string name="mode_short_limit">%1$d منٹ روزانہ</string>
+    <string name="mode_short_interval">%1$d چالو / %2$d بند</string>
+    <string name="mode_interval_title">آہستہ آہستہ کم کریں</string>
+    <string name="mode_interval_desc">شارٹس کچھ دیر چلیں گے، پھر وقفہ۔ سارا دن یہی چکر۔</string>
+    <string name="detail_interval_on">شارٹس اتنی دیر چلیں</string>
+    <string name="detail_interval_off">پھر اتنی دیر بند</string>
+    <string name="detail_interval_tip">مشورہ: 15 / 15 سے شروع کریں۔ ہر ہفتے وقت کم اور وقفہ لمبا کریں (10 / 30، پھر 5 / 60) تاکہ عادت آہستہ آہستہ ختم ہو۔</string>
+    <string name="interval_open_now">ابھی اجازت ہے • %1$d منٹ میں وقفہ</string>
+    <string name="interval_break_now">ابھی وقفہ ہے • %1$d منٹ بعد اجازت</string>
+    <string name="mode_short_off">بند</string>
+
+    <string name="nav_home">ہوم</string>
+    <string name="nav_stats">رپورٹ</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <!-- App detail -->
+    <string name="detail_choose_mode">%1$s کو کیسے بلاک کریں؟</string>
+    <string name="mode_always_title">ہمیشہ بلاک</string>
+    <string name="mode_always_desc">شارٹس کبھی نہیں کھلیں گے۔</string>
+    <string name="mode_limit_title">روزانہ حد</string>
+    <string name="mode_limit_desc">تھوڑا دیکھیں، پھر آدھی رات تک بلاک۔</string>
+    <string name="mode_off_title">بند</string>
+    <string name="mode_off_desc">بلاک نہیں ہو گا۔</string>
+    <string name="limit_minutes">%1$d منٹ</string>
+    <string name="detail_limit_label">روزانہ کتنے منٹ</string>
+    <string name="detail_note_default">صرف %1$s بلاک ہوں گے۔ باقی ایپ چلتی رہے گی۔</string>
+    <string name="detail_note_tiktok">ٹک ٹاک میں صرف چھوٹی ویڈیوز ہیں، اس لیے پوری ایپ بند ہو گی۔</string>
+    <string name="detail_note_snapchat">صرف اسپاٹ لائٹ بلاک ہو گا۔ چیٹ اور کیمرہ چلتے رہیں گے۔</string>
+    <string name="detail_note_browser">کروم، سام سنگ انٹرنیٹ، فائر فاکس، ایج، اوپرا اور بریو میں شارٹس، ریلز اور ٹک ٹاک کی ویب سائٹس بلاک کرتی ہے۔</string>
+
+    <!-- Stats -->
+    <string name="stats_title">آپ کی پیش رفت</string>
+    <string name="stats_week">پچھلے 7 دن</string>
+    <string name="stats_total_blocks">کل بلاک</string>
+    <string name="stats_time_saved">بچایا گیا وقت</string>
+    <string name="stats_today">آج</string>
+    <string name="stats_minutes">%1$d منٹ</string>
+    <string name="stats_hours">%1$d گھنٹے %2$d منٹ</string>
+    <plurals name="stats_streak">
+        <item quantity="one">%d دن سے شارٹس سے پاک 🔥</item>
+        <item quantity="other">%d دن سے شارٹس سے پاک 🔥</item>
+    </plurals>
+    <string name="stats_streak_zero">آپ کا شارٹس سے پاک سلسلہ آج سے شروع 🌱</string>
+    <string name="stats_estimate_note">بچایا گیا وقت اندازہ ہے: ہر بلاک تقریباً 1 منٹ گنا جاتا ہے۔</string>
+    <string name="stats_empty_title">ابھی کوئی بلاک نہیں</string>
+    <string name="stats_empty_body">جب ScrollStop کوئی شارٹ روکے گی تو وہ یہاں نظر آئے گا۔</string>
+
+    <!-- Settings -->
+    <string name="settings_title">سیٹنگز</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_pin">PIN لاک</string>
+    <string name="settings_pin_on">آن: بدلنے کے لیے ٹیپ کریں</string>
+    <string name="settings_pin_off">بند: کوئی بھی سیٹنگز بدل سکتا ہے</string>
+    <string name="settings_remove_pin">PIN ہٹائیں</string>
+    <string name="settings_self_control">سیلف کنٹرول موڈ</string>
+    <string name="settings_self_control_desc">تحفظ بند کرنے میں 10 منٹ لگیں گے۔</string>
+    <string name="settings_schedule">شیڈول</string>
+    <string name="settings_schedule_desc">رات یا پڑھائی کے وقت سب کچھ بلاک۔</string>
+    <string name="settings_uninstall">اَن انسٹال کا اضافی تالا (Device admin)</string>
+    <string name="settings_uninstall_desc">PIN ہو تو ScrollStop ڈیلیٹ کرنے کے لیے پہلے ہی PIN چاہیے۔ یہ اینڈرائیڈ میں دوسرا تالا لگاتا ہے۔</string>
+    <string name="settings_need_pin">پہلے PIN بنائیں</string>
+    <string name="settings_hide_feeds">فیڈ میں شارٹس چھپائیں</string>
+    <string name="settings_hide_feeds_desc">شارٹس کی قطاریں اور شارٹس / ریلز کے بٹن ڈھانپ دیتی ہے، تاکہ نظر ہی نہ آئیں۔</string>
+    <string name="banner_battery_title">ScrollStop کو چلتا رکھیں</string>
+    <string name="banner_battery_body">فون ScrollStop کو سلا سکتا ہے، پھر شارٹس بلاک نہیں ہوں گے۔ اجازت دیں دبائیں۔</string>
+    <string name="settings_silent">خاموشی سے بلاک کریں</string>
+    <string name="settings_silent_desc">شارٹ بلاک ہونے پر کوئی پیغام نہیں، اور چھپی ہوئی جگہ خالی لگتی ہے۔ کسی کو پتا نہیں چلے گا کہ کوئی ایپ یہ کر رہی ہے۔</string>
+    <string name="settings_hide_icon">ایپ کا آئیکن چھپائیں</string>
+    <string name="settings_hide_icon_desc">بچوں کو ہوم اسکرین پر ScrollStop نظر نہیں آئے گی۔</string>
+    <string name="hide_icon_dialog_title">ScrollStop کا آئیکن چھپائیں؟</string>
+    <string name="hide_icon_dialog_body">آئیکن ہوم اسکرین اور ایپس کی فہرست سے غائب ہو جائے گا۔ تحفظ چلتا رہے گا۔\n\nScrollStop دوبارہ کھولنے کے لیے:\n• فون کا ڈائلر کھولیں اور %1$s لکھیں\n• یا: Settings > Accessibility > ScrollStop > Settings\n\nابھی یہ لکھ لیں!</string>
+    <string name="cover_label">🛑 ScrollStop نے چھپایا</string>
+    <string name="settings_battery">چلتی رہے</string>
+    <string name="settings_battery_desc">آپ کے فون کے لیے بیٹری اور آٹو اسٹارٹ کے مشورے۔</string>
+    <string name="settings_how">یہ کیسے کام کرتی ہے</string>
+    <string name="settings_privacy">پرائیویسی پالیسی</string>
+    <string name="settings_about">ہمارے بارے میں</string>
+    <string name="settings_locked_title">سیٹنگز لاک ہیں</string>
+    <string name="settings_locked_body">سیٹنگز بدلنے کے لیے PIN ڈالیں۔</string>
+    <string name="settings_protection_settings">تحفظ کی سیٹنگز</string>
+
+    <!-- PIN -->
+    <string name="pin_enter_title">PIN ڈالیں</string>
+    <string name="pin_wrong">غلط PIN۔ دوبارہ کوشش کریں۔</string>
+    <plurals name="pin_locked">
+        <item quantity="one">بہت زیادہ کوششیں۔ %d سیکنڈ انتظار کریں۔</item>
+        <item quantity="other">بہت زیادہ کوششیں۔ %d سیکنڈ انتظار کریں۔</item>
+    </plurals>
+    <string name="pin_forgot">PIN بھول گئے؟</string>
+    <string name="pin_setup_title">6 ہندسوں کا PIN بنائیں</string>
+    <string name="pin_confirm_title">وہی PIN دوبارہ ڈالیں</string>
+    <string name="pin_mismatch">دونوں PIN ایک جیسے نہیں۔ دوبارہ کوشش کریں۔</string>
+    <string name="pin_question_title">حفاظتی سوال</string>
+    <string name="pin_question_hint">اگر PIN بھول جائیں تو اس جواب سے نیا PIN بنا سکیں گے۔</string>
+    <string name="pin_answer_label">آپ کا جواب</string>
+    <string name="pin_saved">PIN محفوظ ہو گیا 🔒</string>
+    <string name="pin_removed">PIN ہٹا دیا گیا</string>
+    <string name="forgot_title">اپنے حفاظتی سوال کا جواب دیں</string>
+    <string name="forgot_wrong">یہ جواب درست نہیں۔</string>
+    <string name="tamper_message">ScrollStop ڈیلیٹ کرنے یا بدلنے کے لیے والدین کا PIN چاہیے۔</string>
+    <string name="cd_delete_digit">مٹائیں</string>
+    <string-array name="security_questions">
+        <item>آپ کے پہلے اسکول کا نام کیا تھا؟</item>
+        <item>آپ کا پسندیدہ کھانا کون سا ہے؟</item>
+        <item>آپ کی والدہ کس شہر میں پیدا ہوئیں؟</item>
+        <item>آپ کے پہلے دوست کا نام کیا تھا؟</item>
+        <item>آپ کا پسندیدہ رنگ کون سا ہے؟</item>
+    </string-array>
+
+    <!-- Self-control -->
+    <string name="sc_confirm_title">پکا؟</string>
+    <string name="sc_confirm_body">تحفظ 10 منٹ بعد بند ہو گا۔ آپ کسی بھی وقت منسوخ کر سکتے ہیں۔</string>
+    <string name="btn_start_timer">10 منٹ کا ٹائمر شروع کریں</string>
+    <string name="sc_blocked_title">سیلف کنٹرول آن ہے</string>
+    <string name="sc_blocked_body">کوئی سیٹنگ ڈھیلی کرنے کے لیے پہلے تحفظ بند کریں (10 منٹ انتظار)۔</string>
+
+    <!-- Schedule -->
+    <string name="schedule_intro">ان اوقات میں تمام شارٹس بلاک رہیں گے، روزانہ حد والی ایپس بھی۔</string>
+    <string name="schedule_night">رات</string>
+    <string name="schedule_study">پڑھائی کا وقت</string>
+    <string name="schedule_from">سے</string>
+    <string name="schedule_to">تک</string>
+    <string name="schedule_pick_time">وقت چنیں</string>
+
+    <!-- Uninstall protection -->
+    <string name="uninstall_dialog_title">اَن انسٹال تحفظ آن کریں؟</string>
+    <string name="uninstall_dialog_body">اب اینڈرائیڈ \"Device admin\" کی اسکرین دکھائے گا۔ \"Activate\" پر ٹیپ کریں۔\n\nاس کے بعد ScrollStop صرف تب ہٹائی جا سکے گی جب ScrollStop میں PIN ڈالا جائے۔ فون کی سیٹنگز میں ScrollStop کے صفحات بھی PIN مانگیں گے۔\n\nScrollStop ڈیوائس ایڈمن کی کوئی اور طاقت استعمال نہیں کرتی۔</string>
+
+    <!-- Info pages -->
+    <string name="how_body">1۔ ScrollStop صرف یوٹیوب، انسٹاگرام، فیس بک، ٹک ٹاک، اسنیپ چیٹ اور ویب براؤزر دیکھتی ہے۔\n\n2۔ جب کوئی شارٹ یا ریل کھلتی ہے تو یہ اسکرین پہچانتی ہے (پوری اسکرین والا عمودی پلیئر یا چُنا ہوا شارٹس/ریلز ٹیب) اور آپ کی جگہ \"واپس\" دباتی ہے۔ ٹک ٹاک پوری کی پوری چھوٹی ویڈیوز ہے، اس لیے ہوم اسکرین پر لے جاتی ہے۔\n\n3۔ باقی ایپ چلتی رہتی ہے: یوٹیوب کی عام ویڈیوز، انسٹاگرام چیٹ، اسٹوریز اور فیڈ، فیس بک پوسٹس۔\n\n4۔ روزانہ حد میں آپ روز چند منٹ دیکھ سکتے ہیں؛ اس کے بعد آدھی رات تک شارٹس بلاک۔\n\n5۔ اگر کوئی ایپ اپنا ڈیزائن بدلے تو ScrollStop غلطی سے کوئی عام چیز بلاک کرنے کے بجائے ایک شارٹ کو گزر جانے دیتی ہے۔</string>
+    <string name="privacy_body">ScrollStop پرائیویسی پالیسی\n\n• ScrollStop کوئی ذاتی ڈیٹا جمع نہیں کرتی۔\n• ScrollStop کے پاس انٹرنیٹ کی اجازت نہیں۔ ایپ سے کچھ بھی بھیجا نہیں جا سکتا۔\n• Accessibility اجازت صرف یوٹیوب، انسٹاگرام، فیس بک، ٹک ٹاک، اسنیپ چیٹ اور ویب براؤزر میں شارٹ ویڈیو کی اسکرین پہچاننے اور واپس / ہوم دبانے کے لیے استعمال ہوتی ہے۔ اسکرین اسی لمحے فون پر دیکھی جاتی ہے اور کبھی محفوظ نہیں ہوتی۔\n• اس فون پر صرف یہ محفوظ ہوتا ہے: آپ کی سیٹنگز، PIN کا ہیش (اگر بنایا ہو) اور روزانہ بلاک ہونے والے شارٹس کی گنتی۔\n• کوئی اشتہار، اینالیٹکس، ٹریکنگ یا اکاؤنٹ نہیں۔\n• ScrollStop اَن انسٹال کرنے سے اس کا سارا ڈیٹا مٹ جاتا ہے۔</string>
+    <string name="about_body">ScrollStop %1$s\n\nہمیشہ مفت۔ نہ اشتہار، نہ خریداری، نہ انٹرنیٹ۔\n\nنہ ختم ہونے والی چھوٹی ویڈیوز سے لوگوں کا وقت واپس دلانے کے لیے بنائی گئی۔</string>
+</resources>

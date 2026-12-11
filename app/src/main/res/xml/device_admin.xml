@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No policies are used: being an active device admin is enough to stop a one-tap uninstall. -->
+<device-admin>
+    <uses-policies />
+</device-admin>

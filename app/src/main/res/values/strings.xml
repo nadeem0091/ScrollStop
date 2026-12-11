@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">ScrollStop</string>
+
+    <!-- System texts -->
+    <string name="accessibility_service_description">ScrollStop uses this permission ONLY to recognise short-video screens (YouTube Shorts, Instagram Reels, Facebook Reels, TikTok, Snapchat Spotlight, Shorts websites) and to press Back for you. It reads the screen of those apps only. Nothing is stored, collected or sent anywhere. ScrollStop has no internet permission.</string>
+    <string name="device_admin_description">Stops ScrollStop from being removed without the PIN.</string>
+    <string name="device_admin_explanation">With this on, ScrollStop cannot be uninstalled until this is switched off, and switching it off needs your PIN. No other control over the phone is used.</string>
+    <string name="device_admin_disable_warning">Uninstall protection will be turned off.</string>
+    <string name="notif_channel_name">Protection status</string>
+    <string name="notif_channel_desc">Tells you when Shorts blocking stops working.</string>
+    <string name="notif_off_title">Protection is off</string>
+    <string name="notif_off_text">Shorts are not being blocked. Tap here and switch ScrollStop on again.</string>
+    <string name="overlay_blocked">Shorts blocked 🛑 — you saved 1 minute</string>
+
+    <!-- Common buttons -->
+    <string name="btn_next">Next</string>
+    <string name="btn_start">Get started</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_agree">Agree &amp; continue</string>
+    <string name="btn_not_now">Not now</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_allow">Allow</string>
+    <string name="btn_turn_on">Turn on</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_unlock">Unlock</string>
+    <string name="btn_back">Back</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title_1">Shorts are eating your time</string>
+    <string name="onb_body_1">One more video… and an hour is gone. Endless short videos steal time every day.</string>
+    <string name="onb_title_2">Only Shorts are blocked</string>
+    <string name="onb_body_2">Normal YouTube videos, Instagram chats and Facebook posts keep working.</string>
+    <string name="onb_title_3">Choose your language</string>
+    <string name="onb_body_3">You can change it later in Settings.</string>
+    <string name="lang_urdu" translatable="false">اردو</string>
+    <string name="lang_english" translatable="false">English</string>
+
+    <!-- Permission -->
+    <string name="perm_disclosure_title">One permission is needed</string>
+    <string name="perm_disclosure_intro">To block Shorts, ScrollStop uses Android\'s Accessibility permission. Please read what it does:</string>
+    <string name="perm_point_1">It looks ONLY at YouTube, Instagram, Facebook, TikTok, Snapchat and web browsers, to recognise Shorts and Reels screens.</string>
+    <string name="perm_point_2">When a Short opens, it presses Back for you (TikTok: goes to the home screen).</string>
+    <string name="perm_point_3">Nothing is saved, collected or shared. ScrollStop has no internet permission, so no data can leave your phone.</string>
+    <string name="perm_point_4">You can switch it off at any time.</string>
+    <string name="perm_guide_title">Turn on Protection</string>
+    <string name="perm_step_1">Tap “Open Settings” below.</string>
+    <string name="perm_step_2">Find “ScrollStop”. It may be under “Installed apps” or “Downloaded apps”.</string>
+    <string name="perm_step_3">Switch it ON and tap “Allow”.</string>
+    <string name="perm_waiting">Waiting for you to switch it on…</string>
+    <string name="perm_done">Protection is ON ✅</string>
+    <string name="perm_restricted_tip">Switch is grey or says “Restricted setting”? Open App info > ⋮ menu (top corner) > “Allow restricted settings”, then try again.</string>
+    <string name="btn_app_info">Open App info</string>
+    <string name="perm_notif_title">Allow reminders</string>
+    <string name="perm_notif_body">So we can tell you if Protection gets switched off.</string>
+    <string name="oem_title">Phone tips, so it keeps working</string>
+    <string name="oem_intro">Some phones stop background apps. If blocking stops after a while, do this:</string>
+    <string name="oem_xiaomi">Xiaomi / Redmi / POCO: turn on Autostart, and set Battery saver to “No restrictions”.</string>
+    <string name="oem_oppo">Oppo / Realme / OnePlus: allow Auto launch and turn off battery optimization.</string>
+    <string name="oem_vivo">Vivo / iQOO: allow Background start and High background power use.</string>
+    <string name="oem_samsung">Samsung: Battery > Background usage limits > remove ScrollStop from Sleeping apps.</string>
+    <string name="btn_autostart">Autostart</string>
+    <string name="btn_battery">Battery</string>
+
+    <!-- Home -->
+    <string name="home_protection_on">Protection ON</string>
+    <string name="home_protection_off">Protection OFF</string>
+    <string name="home_tap_to_turn_off">Tap to turn off</string>
+    <string name="home_tap_to_turn_on">Tap to turn on</string>
+    <string name="banner_off_title">Protection is off — turn it on again</string>
+    <string name="banner_off_body">The phone switched ScrollStop off, so Shorts are not blocked.</string>
+    <plurals name="home_stats_blocks">
+        <item quantity="one">Blocked %d time today</item>
+        <item quantity="other">Blocked %d times today</item>
+    </plurals>
+    <plurals name="home_stats_minutes">
+        <item quantity="one">~%d minute saved</item>
+        <item quantity="other">~%d minutes saved</item>
+    </plurals>
+    <string name="home_more">More</string>
+    <string name="home_schedule_active">Schedule time: all Shorts are blocked now</string>
+    <string name="countdown_title">Protection turns off in %1$s</string>
+    <string name="countdown_body">Changed your mind? Cancel keeps you protected.</string>
+    <string name="used_today">%1$d of %2$d min used today</string>
+
+    <string name="app_youtube" translatable="false">YouTube</string>
+    <string name="app_instagram" translatable="false">Instagram</string>
+    <string name="app_facebook" translatable="false">Facebook</string>
+    <string name="app_tiktok" translatable="false">TikTok</string>
+    <string name="app_snapchat" translatable="false">Snapchat</string>
+    <string name="app_browser">Browsers</string>
+    <string name="app_sub_youtube">Shorts</string>
+    <string name="app_sub_instagram">Reels</string>
+    <string name="app_sub_facebook">Reels</string>
+    <string name="app_sub_tiktok">Whole app</string>
+    <string name="app_sub_snapchat">Spotlight</string>
+    <string name="app_sub_browser">Shorts websites</string>
+
+    <string name="mode_short_always">Always</string>
+    <string name="mode_short_limit">%1$d min/day</string>
+    <string name="mode_short_off">Off</string>
+    <string name="mode_short_interval">%1$d on / %2$d off</string>
+    <string name="mode_interval_title">Reduce slowly</string>
+    <string name="mode_interval_desc">Shorts work for a while, then take a break. Repeats all day.</string>
+    <string name="detail_interval_on">Shorts allowed for</string>
+    <string name="detail_interval_off">Then blocked for</string>
+    <string name="detail_interval_tip">Tip: start with 15 / 15. Every week give less time and a longer break (10 / 30, then 5 / 60) to slowly break the habit.</string>
+    <string name="interval_open_now">Allowed now • break in %1$d min</string>
+    <string name="interval_break_now">Break now • allowed again in %1$d min</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- App detail -->
+    <string name="detail_choose_mode">How should %1$s be blocked?</string>
+    <string name="mode_always_title">Always block</string>
+    <string name="mode_always_desc">Shorts never open.</string>
+    <string name="mode_limit_title">Daily limit</string>
+    <string name="mode_limit_desc">Watch a little, then blocked until midnight.</string>
+    <string name="mode_off_title">Off</string>
+    <string name="mode_off_desc">Not blocked.</string>
+    <string name="limit_minutes">%1$d min</string>
+    <string name="detail_limit_label">Minutes per day</string>
+    <string name="detail_note_default">Only %1$s are blocked. The rest of the app keeps working.</string>
+    <string name="detail_note_tiktok">TikTok is only short videos, so the whole app is closed.</string>
+    <string name="detail_note_snapchat">Only Spotlight is blocked. Chats and camera keep working.</string>
+    <string name="detail_note_browser">Blocks Shorts, Reels and TikTok websites in Chrome, Samsung Internet, Firefox, Edge, Opera and Brave.</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Your progress</string>
+    <string name="stats_week">Last 7 days</string>
+    <string name="stats_total_blocks">Total blocks</string>
+    <string name="stats_time_saved">Time saved</string>
+    <string name="stats_today">Today</string>
+    <string name="stats_minutes">%1$d min</string>
+    <string name="stats_hours">%1$d h %2$d min</string>
+    <plurals name="stats_streak">
+        <item quantity="one">%d day Shorts-free 🔥</item>
+        <item quantity="other">%d days Shorts-free 🔥</item>
+    </plurals>
+    <string name="stats_streak_zero">Your Shorts-free streak starts today 🌱</string>
+    <string name="stats_estimate_note">Time saved is an estimate: every block counts as about 1 minute.</string>
+    <string name="stats_empty_title">No blocks yet</string>
+    <string name="stats_empty_body">When ScrollStop stops a Short, it will show up here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_pin">PIN lock</string>
+    <string name="settings_pin_on">On: tap to change</string>
+    <string name="settings_pin_off">Off: anyone can change settings</string>
+    <string name="settings_remove_pin">Remove PIN</string>
+    <string name="settings_self_control">Self-control mode</string>
+    <string name="settings_self_control_desc">Turning protection off takes 10 minutes.</string>
+    <string name="settings_schedule">Schedule</string>
+    <string name="settings_schedule_desc">Block everything at night or study time.</string>
+    <string name="settings_uninstall">Extra uninstall lock (Device admin)</string>
+    <string name="settings_uninstall_desc">With a PIN, deleting ScrollStop already needs the PIN. This adds a second lock in Android itself.</string>
+    <string name="settings_need_pin">Set a PIN first</string>
+    <string name="settings_hide_feeds">Hide Shorts in feeds</string>
+    <string name="settings_hide_feeds_desc">Covers Shorts shelves and the Shorts / Reels buttons, so they are not even seen.</string>
+    <string name="banner_battery_title">Keep ScrollStop running</string>
+    <string name="banner_battery_body">Your phone may put ScrollStop to sleep, and then Shorts are not blocked. Tap Allow.</string>
+    <string name="settings_silent">Block silently</string>
+    <string name="settings_silent_desc">No message when a Short is blocked, and hidden parts look like empty space. Nobody can tell an app is doing it.</string>
+    <string name="settings_hide_icon">Hide app icon</string>
+    <string name="settings_hide_icon_desc">Children won\'t see ScrollStop on the home screen.</string>
+    <string name="hide_icon_dialog_title">Hide the ScrollStop icon?</string>
+    <string name="hide_icon_dialog_body">The icon disappears from the home screen and app list. Protection keeps working.\n\nTo open ScrollStop again:\n• Open the phone dialer and type %1$s\n• Or: Settings > Accessibility > ScrollStop > Settings\n\nWrite this down now!</string>
+    <string name="cover_label">🛑 Hidden by ScrollStop</string>
+    <string name="settings_battery">Keep it working</string>
+    <string name="settings_battery_desc">Battery and autostart tips for your phone.</string>
+    <string name="settings_how">How it works</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_about">About</string>
+    <string name="settings_locked_title">Settings are locked</string>
+    <string name="settings_locked_body">Enter the PIN to change settings.</string>
+    <string name="settings_protection_settings">Protection settings</string>
+
+    <!-- PIN -->
+    <string name="pin_enter_title">Enter PIN</string>
+    <string name="pin_wrong">Wrong PIN. Try again.</string>
+    <plurals name="pin_locked">
+        <item quantity="one">Too many tries. Wait %d second.</item>
+        <item quantity="other">Too many tries. Wait %d seconds.</item>
+    </plurals>
+    <string name="pin_forgot">Forgot PIN?</string>
+    <string name="pin_setup_title">Create a 6-digit PIN</string>
+    <string name="pin_confirm_title">Enter the same PIN again</string>
+    <string name="pin_mismatch">PINs don\'t match. Try again.</string>
+    <string name="pin_question_title">Security question</string>
+    <string name="pin_question_hint">If you forget the PIN, this answer lets you make a new one.</string>
+    <string name="pin_answer_label">Your answer</string>
+    <string name="pin_saved">PIN saved 🔒</string>
+    <string name="pin_removed">PIN removed</string>
+    <string name="forgot_title">Answer your security question</string>
+    <string name="forgot_wrong">That answer is not right.</string>
+    <string name="tamper_message">Deleting or changing ScrollStop needs the parent\'s PIN.</string>
+    <string name="cd_delete_digit">Delete</string>
+    <string-array name="security_questions">
+        <item>What was the name of your first school?</item>
+        <item>What is your favourite food?</item>
+        <item>In which city was your mother born?</item>
+        <item>What was the name of your first friend?</item>
+        <item>What is your favourite colour?</item>
+    </string-array>
+
+    <!-- Self-control -->
+    <string name="sc_confirm_title">Sure?</string>
+    <string name="sc_confirm_body">Protection will turn off after 10 minutes. You can cancel at any time.</string>
+    <string name="btn_start_timer">Start 10-minute timer</string>
+    <string name="sc_blocked_title">Self-control is on</string>
+    <string name="sc_blocked_body">To loosen a setting, first turn Protection off (10-minute wait).</string>
+
+    <!-- Schedule -->
+    <string name="schedule_intro">During these hours ALL Shorts are blocked, even apps with a daily limit.</string>
+    <string name="schedule_night">Night</string>
+    <string name="schedule_study">Study time</string>
+    <string name="schedule_from">From</string>
+    <string name="schedule_to">To</string>
+    <string name="schedule_pick_time">Choose time</string>
+
+    <!-- Uninstall protection -->
+    <string name="uninstall_dialog_title">Turn on uninstall protection?</string>
+    <string name="uninstall_dialog_body">Android will show a “Device admin” screen next. Tap “Activate”.\n\nAfter that, ScrollStop can only be removed after the PIN is entered in ScrollStop. Phone Settings pages for ScrollStop will also ask for the PIN.\n\nScrollStop does NOT use any other device-admin power.</string>
+
+    <!-- Info pages -->
+    <string name="how_body">1. ScrollStop watches only YouTube, Instagram, Facebook, TikTok, Snapchat and web browsers.\n\n2. When a Short or Reel opens, it recognises the screen (the full-screen vertical player or the selected Shorts/Reels tab) and presses Back for you. TikTok is all short videos, so it goes to the home screen.\n\n3. The rest of each app keeps working: normal YouTube videos, Instagram chats, stories and feed, Facebook posts.\n\n4. Daily limit lets you watch a few minutes per day; after that Shorts are blocked until midnight.\n\n5. If an app changes its design, ScrollStop rather lets a Short through than blocks something normal by mistake.</string>
+    <string name="privacy_body">ScrollStop privacy policy\n\n• ScrollStop collects NO personal data.\n• ScrollStop has no internet permission. Nothing can be sent from the app.\n• The Accessibility permission is used only to recognise short-video screens in YouTube, Instagram, Facebook, TikTok, Snapchat and web browsers, and to press Back / Home. Screen content is checked on the phone at that moment and never saved.\n• Only these are saved, on this phone: your settings, a hashed PIN (if you set one) and daily counts of blocked Shorts.\n• No ads, no analytics, no tracking, no accounts.\n• Uninstalling ScrollStop deletes all of its data.</string>
+    <string name="about_body">ScrollStop %1$s\n\nFree forever. No ads, no purchases, no internet.\n\nMade to help people take their time back from endless short videos.</string>
+</resources>

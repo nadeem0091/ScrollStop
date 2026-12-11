@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A phone with a coral "pause" badge: Shorts are paused. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Phone body -->
+    <path
+        android:fillColor="#FAF9F6"
+        android:pathData="M42,30h22a5,5 0,0 1,5 5v38a5,5 0,0 1,-5 5h-22a5,5 0,0 1,-5 -5v-38a5,5 0,0 1,5 -5z" />
+    <!-- Screen -->
+    <path
+        android:fillColor="#0B5750"
+        android:pathData="M42,36h22v32h-22z" />
+    <!-- Play triangle on the screen -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M49,45l9,6l-9,6z" />
+    <!-- Coral badge -->
+    <path
+        android:fillColor="#F97366"
+        android:pathData="M66,66m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0" />
+    <!-- Pause bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61.5,59.5h3.5v13h-3.5z M67,59.5h3.5v13h-3.5z" />
+</vector>
